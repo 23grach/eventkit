@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Reminders"
+  short_description: "Manage Reminders with the apple CLI"
+  default_prompt: "Use $apple-reminders to read or change Apple Reminders safely through the apple CLI."

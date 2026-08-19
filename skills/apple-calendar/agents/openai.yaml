@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Calendar"
+  short_description: "Manage Calendar with the apple CLI"
+  default_prompt: "Use $apple-calendar to read or change Apple Calendar safely through the apple CLI."
