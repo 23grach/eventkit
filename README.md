@@ -6,11 +6,11 @@ Agents like Codex can list, search, add, change, and delete your events and remi
 
 ## Features
 
-- Read and change calendars, events, reminder lists, and reminders
-- Search by title, notes, dates, and other fields, and look for conflicts or free time
-- Preview a change before it happens, and change only the fields you name
-- JSON output that an agent can read and act on
-- Optional Codex skills that give the agent its rules
+- Read and change calendars, events, reminder lists, and reminders.
+- Search by title, notes, dates, and other fields, and look for conflicts or free time.
+- Preview a change before it happens, and change only the fields you name.
+- JSON output that an agent can read and act on.
+- Optional Codex skills that give the agent its rules.
 
 ## Install
 
@@ -38,10 +38,10 @@ The tool talks to the Calendar and Reminders data already on your Mac. The agent
 
 ## Tech stack
 
-- Swift — the language of the `apple` command
-- EventKit — Apple's public API for Calendar and Reminders
-- CoreLocation — used for location fields
-- Swift Package Manager — builds and installs the tool
+- Swift — the language of the `apple` command.
+- EventKit — Apple's public API for Calendar and Reminders.
+- CoreLocation — used for location fields.
+- Swift Package Manager — builds and installs the tool.
 
 ## Development
 
