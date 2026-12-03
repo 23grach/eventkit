@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a problem with the apple command or a skill
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Plain description of the bug and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Steps to reproduce
+      description: The apple command you ran and what it printed.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Calendar
+        - Reminders
+        - Install or setup
+        - Skills
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: apple --version
+      description: Output of apple --version.
+    validations:
+      required: false
+
+  - type: textarea
+    id: output
+    attributes:
+      label: Command output
+      description: Paste the JSON or error the command printed.
+      render: shell
+    validations:
+      required: false
